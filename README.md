@@ -78,20 +78,23 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1083" height="425" alt="image" src="https://github.com/user-attachments/assets/d6d3baa5-c212-437d-8d8f-ac4302b248c2" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1075" height="191" alt="Captura de tela 2026-11-30 222310" src="https://github.com/user-attachments/assets/265e75cf-29c0-4a51-8838-fbb34e055393" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+[Cole aqui o print da dica que destravou você]
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1037" height="260" alt="image" src="https://github.com/user-attachments/assets/41c6e240-3fc1-40d6-abb0-aced0d2ea692" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Configurar o DIO Agent foi tranquilo, pois já tinha experiência criando agentes antes, e achei as explicações dos conceitos bem fáceis de entender. Na parte prática, demorei um pouco para absorver a lógica sem receber o código pronto, mas as dicas ajudaram bastante e consegui desenvolver a solução por conta própria. Agora, o plano de estudos organizado pelo agente vai guiar meus próximos passos com foco no meu objetivo de me tornar uma AI Builder.
